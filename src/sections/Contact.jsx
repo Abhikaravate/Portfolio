@@ -56,7 +56,7 @@ export default function Contact() {
               <div>
                 <h4 className="text-lg font-bold text-white mb-1">Email Us</h4>
                 <p className="text-slate-400 text-sm mb-2">For general inquiries</p>
-                <a href="mailto:hello@devduo.app" className="text-brand-400 font-medium hover:underline">hello@devduo.app</a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hello@devduo.app" target="_blank" rel="noopener noreferrer" className="text-brand-400 font-medium hover:underline">hello@devduo.app</a>
               </div>
             </div>
 

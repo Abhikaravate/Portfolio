@@ -15,24 +15,24 @@ import {
 
 export const teamMembers = [
   {
-    name: "Alex Stark",
+    name: "Abhijeet Karavate",
     role: "Full-Stack Developer",
     bio: "MCA student specializing in building robust, modern web apps and scalable architectures. With a solid foundation in backend services and cloud deployment.",
-    image: "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?q=80&w=300&auto=format&fit=crop",
+    image: "/abhijit.png",
     socials: {
-      github: "#",
-      linkedin: "#",
+      github: "https://github.com/Abhikaravate/Abhikaravate",
+      linkedin: "https://www.linkedin.com/in/abhijeet-karavate-505a59311/",
       twitter: "#",
     }
   },
   {
-    name: "Jordan Lee",
+    name: "Adityaraj Patil",
     role: "Frontend Developer & UI/UX",
     bio: "Passionate about crafting pixel-perfect interfaces and seamless user experiences. Experienced with modern frontend frameworks and micro-animations.",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop",
+    image: "",
     socials: {
-      github: "#",
-      linkedin: "#",
+      github: "GitHub/ AdityarajPatil_03",
+      linkedin: "https://www.linkedin.com/in/adityaraj-patil-113b8a296/",
       twitter: "#",
     }
   }
@@ -77,7 +77,7 @@ export const services = [
     title: "Full Stack Web Apps",
     description: "End-to-end web applications with custom user portals and dashboards.",
     icon: Layout,
-    priceHint: "Starting from ₹35,000"
+    priceHint: "Starting from ₹25,000"
   },
   {
     title: "API Development",
